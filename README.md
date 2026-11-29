@@ -320,6 +320,9 @@
 - **🤖 [Sno Station](https://github.com/sno-ai/sno-station)**  
   *简介：开源、本地运行的多智能体团队，把 Codex、Claude Code、Cursor、Hermes Agent 和 OpenClaw 放进同一个团队：一个 Agent 额度用完，另一个接着做同一个任务；写代码的和审代码的不是同一个 Agent，跨厂商互相评审。Apache-2.0。*
 
+- **🤖 [Agent Barn](https://github.com/aai-labs/agent-barn)**  
+  *简介：开源（Apache-2.0）的 AI Agent 控制平面。团队可在 Slack、Teams、Telegram、Discord 或邮件中与 Agent 对话，Agent 可跨 Jira、GitHub、Confluence 等工具工作，每次对话、工具调用、日志和成本都有记录。可通过 Helm 部署在自有 Kubernetes 集群上，运行 Hermes、OpenClaw 等 Agent 运行时。*
+
 ## 资源中心
 
 - **📚 [awesome-foundation-agents](https://github.com/FoundationAgents/awesome-foundation-agents)**  
