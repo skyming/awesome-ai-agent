@@ -348,3 +348,6 @@
 
 - **📚 [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**  
   *简介：精选的LLM应用集合，基于RAG和AI agents构建，支持OpenAI、Anthropic、Google以及DeepSeek、Qwen、Llama等开源模型，可本地运行。*
+
+- **📚 [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)**  
+  *简介：开源（MIT）的免费 LLM API 数据集，整理 95 家提供免费额度或试用额度的模型 API，注明限额、是否需要信用卡、是否兼容 OpenAI 以及核验日期，并附带 MCP 服务器，可在 Agent 中直接查询。*
