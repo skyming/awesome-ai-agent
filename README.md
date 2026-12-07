@@ -178,6 +178,9 @@
 - **🛠️ [Aident Loadout](https://aident.ai) · [GitHub](https://github.com/Aident-AI/aident-skill)**  
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
+- **🛠️ [Sandscale](https://sandscale.dev) · [MCP](https://mcp.sandscale.dev/mcp)**  
+  *简介：把编程智能体的工作从笔记本上移走。每位开发者最多 30 个环境，每个最多 16 核、32 GB 内存。 可通过远程 MCP 服务器（`https://mcp.sandscale.dev/mcp`）使用。提供免费套餐。*
+
 
 ## 评测基准
 
