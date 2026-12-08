@@ -178,6 +178,9 @@
 - **🛠️ [Aident Loadout](https://aident.ai) · [GitHub](https://github.com/Aident-AI/aident-skill)**  
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
+- **💳 [IMBA Wallet Agent MCP](https://api-docs.imbawallet.com/agent) · [GitHub](https://github.com/IMBAwallet/agent-mcp)**  
+  *简介：MIT 开源的 AI Agent 预付消费 MCP 服务器与技能包：提供免注册托管文档 MCP（`https://imbawallet.com/mcp/docs`）、Ed25519 签名预付消费 MCP（`https://imbawallet.com/mcp/spend`，无加密提现端点）及 OpenAPI 3.0.3，让 Claude Code、Codex、Cursor 等 Agent 在预算上限内开立虚拟 Visa/Mastercard 卡、购买 150+ 国家旅行 eSIM 与 20,000+ 数字礼品卡。*
+
 
 ## 评测基准
 
