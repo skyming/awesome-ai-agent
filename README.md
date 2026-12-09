@@ -179,6 +179,9 @@
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
 
+- **🛠️ [Imagera](https://imagera.ai/mcp) · [GitHub](https://github.com/alexadams6ix/imagera-skills)**  
+  *简介：Imagera 托管的 MCP 服务器（`https://mcp.imagera.ai/mcp`，Streamable HTTP，OAuth 登录），让 Claude Code、Codex、Cursor 等 MCP 客户端生成和编辑图片、视频、配音与音乐，并运行产品图、广告、短视频等多步任务；保存的 Character ID 让同一张脸或同一个产品在多个镜头中保持一致。每次生成前先报出积分价格，需付费 Imagera 账号；插件与 Skills 以 MIT 开源。*
+
 ## 评测基准
 
 - **📊 [AI Agent评测基准大揭秘：智能体的「体检标准」](https://mp.weixin.qq.com/s/9GCY-ufxNVnc-yCdFGnOeQ)**  
