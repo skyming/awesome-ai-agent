@@ -178,6 +178,9 @@
 - **🛠️ [Aident Loadout](https://aident.ai) · [GitHub](https://github.com/Aident-AI/aident-skill)**  
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
+- **🛠️ [Browz](https://gobrowz.com/?ref=skyming-awesome-ai-agent) · [Agent 文档](https://gobrowz.com/docs/ai-agents)**  
+  *简介：为每个 AI Agent 提供一个独立、持久的浏览器，各自拥有自己的身份、代理和登录状态。Agent 可通过远程 MCP 服务器（`https://mcp.gobrowz.com/mcp`，OAuth 登录，免费公测）或本地 `npx -y @browz/mcp`（需配合 Browz 应用）使用，也可使用带 OpenAPI 的本地 REST API、TypeScript SDK `@browz/sdk` 和 `browz` CLI；Agent 密钥可限定到指定的浏览器配置文件和网站。提供免费套餐。*
+
 
 ## 评测基准
 
