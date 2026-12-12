@@ -250,6 +250,9 @@
 - **🛡️ [npmscan](https://npmscan.com/mcp) · [GitHub](https://github.com/salemalem/npmscan-mcp-plugin)**  
   *简介：面向 AI 编程 Agent 的 npm 供应链安全检查：远程 MCP 服务器（`https://npmscan.com/api/mcp`）加 5 个 Skill，让 Agent 在推荐或安装 npm 包前检查恶意包、已知漏洞、仿冒包名、维护者变更、安装脚本和发布来源证明，并可对依赖变更给出 PASS/WARN/FAIL 合并结论。只读、免费、无需注册；服务端不开源，客户端插件与 Skills 为 MIT 开源。*
 
+- **🛡️ [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)**  
+  *简介：Trustabl 开源（Apache-2.0，Go）的 AI Agent 与 MCP 服务器代码静态扫描器，用确定性规则检测可靠性与安全配置问题，如工具描述含糊、缺少重试与超时、参数未声明类型、缺少护栏、工具授权超出 Agent 声明用途等，并以针对性编辑应用修复建议。扫描完全在本地运行，无需账号、不上传代码、不调用 LLM（应用修复时使用用户自己的 Anthropic、OpenAI 或 Google 密钥）；覆盖 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP 等 9 个 SDK，输出文本、JSON 或 SARIF，也可作为本地 stdio MCP 服务器运行（`trustabl mcp`）。*
+
 ## 开源项目
 
 - **🤖 [openclaw](https://github.com/openclaw/openclaw)**  
