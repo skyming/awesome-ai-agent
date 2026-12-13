@@ -185,6 +185,9 @@
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
 
+- **🛠️ [Grip](https://gripui.com/go/gh-skyming-agent?to=pricing) · [GitHub](https://github.com/DO-SAY-GO/gripui)**  
+  *简介：本地浏览器自动化 CLI 与 MCP 服务，让 Agent 通过结构化页面快照和编号操作引用驱动你自己的 Chrome（CDP）或 Firefox（WebDriver BiDi），遇到登录、2FA 和验证码时可交还给人工。DOSAYGO 出品的商业产品：Claude Code 插件（[grip-plugin](https://github.com/DO-SAY-GO/grip-plugin)）免费，但 Grip 本身需付费许可（Solo Dev $79/年，Pro Runner $499/年，无免费版）。*
+
 ## 评测基准
 
 - **📊 [AI Agent评测基准大揭秘：智能体的「体检标准」](https://mp.weixin.qq.com/s/9GCY-ufxNVnc-yCdFGnOeQ)**  
