@@ -126,6 +126,12 @@
 - **📄 [From Local to Global: A Graph RAG Approach to Query-Focused Summarization](https://arxiv.org/abs/2404.16130)**  
   *简介：微软提出的图结构 RAG 方法，将文档实体抽取为知识图谱，通过社区检测与分层摘要实现"全局问题"的答案合成，在需要跨文档推理的场景中表现优异。*
 
+- **📄 [ParamMute: Suppressing Knowledge-Critical FFNs for Faithful Retrieval-Augmented Generation](https://arxiv.org/abs/2502.15543)**  
+  *简介：NeurIPS 2025。发现 RAG 不忠实输出与中深层 FFN 过度激活相关，通过抑制相关 FFN 并结合即插即用适配提升模型对检索上下文的忠实度，同时发布 CoFaithfulQA 评测基准。[[code](https://github.com/OpenBMB/ParamMute)] [[project](https://passionate11.github.io/ParamMute-project-page/)]*
+
+- **📄 [ExpandR: Teaching Dense Retrievers Beyond Queries with LLM Guidance](https://aclanthology.org/2025.emnlp-main.963/)**  
+  *简介：EMNLP 2025 Main (Oral)。联合优化基于 LLM 的查询扩展与稠密检索器，结合检索器奖励与偏好对齐（DPO）让 LLM 生成更贴合检索效用的查询扩展，并反哺稠密检索器训练。[[code](https://github.com/NEUIR/ExpandR)] [[arXiv](https://arxiv.org/abs/2502.17057)]*
+
 ## 评估观测
 
 - **📊 [Bringing Observability to Claude Code: OpenTelemetry in Action](https://signoz.io/blog/claude-code-monitoring-with-opentelemetry/)**  
@@ -204,6 +210,9 @@
 
 - **📊 [PerspectiveGap](https://arxiv.org/abs/2606.08878)**  
   *简介：首个评测 LLM 多 agent 提示词写作的 benchmark。10 种拓扑、110 个场景，测 LLM 能不能把上下文片段分配给对的 subagent。33 个商业模型的平均通过率只有 17.2%。[[code](https://github.com/WhymustIhaveaname/PerspectiveGap)]*
+
+- **📊 [EC²-Bench (EC2-Bench)](https://arxiv.org/abs/2610.17816)**  
+  *简介：面向长程 LLM Agent 端云协同的系统性分析与评测基准，包含 128 个可执行数字工作区任务（其中 100 个含隐私标注），联合评估任务表现、云端成本与隐私暴露，对比查询路由、单步路由、端侧主导委派与端侧主导咨询四种协作策略。9B 端侧模型通过端云协同可以约 15% 的云端成本达到纯云端约 73% 的性能。[[code](https://github.com/OpenBMB/EC2-Bench)] [[project](https://passionate11.github.io/ec2-bench-project-page/)] [[dataset](https://huggingface.co/datasets/chengpingan/EC2-Bench)]*
 
 
 ## 自我进化
