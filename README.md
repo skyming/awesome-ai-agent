@@ -109,6 +109,9 @@
 - **🧠 [Mnemoverse Memory](https://github.com/mnemoverse/mcp-memory-server)**  
   *简介：面向 AI Agent 的 MCP 持久记忆服务器。Agent 对召回的记忆反馈“有帮助”或“有误导”，后续召回会据此重新排序；同一份记忆在 Claude Code、Cursor、VS Code、ChatGPT 之间共用。两种接入方式：npm 包 `@mnemoverse/mcp-memory-server` 以 API key 在本地运行，或直连托管端点 `mcp.mnemoverse.com/mcp` 以 OAuth 登录。MCP 服务器与 Python SDK 为 MIT 开源，记忆引擎为托管服务，提供免费额度。*
 
+- **🧠 [ClickHouse Loom](https://github.com/ClickHouse/loom)**  
+  *简介：ClickHouse 开源（Apache-2.0）的自托管记忆服务器，供团队的编程智能体共享。记忆与它所描述的函数和文件相关联：代码重命名或移动后关联随之更新，代码改动时会被标记。同一服务还提供代码索引（定义、调用方、变更影响）、文档检索、决策记录和运行历史，通过 MCP、HTTP、Python 或 TypeScript 接入，数据存储在 ClickHouse 中。*
+
 ## RAG 实践
 
 - **📖 [大淘宝技术-RAG 全链路技术详解](https://mp.weixin.qq.com/s/aA2PFaabKNlDq96jhAdDkQ)**  
