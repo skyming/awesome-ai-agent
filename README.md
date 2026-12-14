@@ -262,6 +262,9 @@
 - **🛡️ [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)**  
   *简介：Trustabl 开源（Apache-2.0，Go）的 AI Agent 与 MCP 服务器代码静态扫描器，用确定性规则检测可靠性与安全配置问题，如工具描述含糊、缺少重试与超时、参数未声明类型、缺少护栏、工具授权超出 Agent 声明用途等，并以针对性编辑应用修复建议。扫描完全在本地运行，无需账号、不上传代码、不调用 LLM（应用修复时使用用户自己的 Anthropic、OpenAI 或 Google 密钥）；覆盖 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP 等 9 个 SDK，输出文本、JSON 或 SARIF，也可作为本地 stdio MCP 服务器运行（`trustabl mcp`）。*
 
+- **🛡️ [Inola Cordon](https://inola.ai/docs/models/cordon/)**  
+  *简介：间接提示注入检测模型（API）：在文档、网页、邮件和工具输出进入 LLM 或 Agent 之前进行检测，提供免费套餐。*
+
 ## 开源项目
 
 - **🤖 [openclaw](https://github.com/openclaw/openclaw)**  
