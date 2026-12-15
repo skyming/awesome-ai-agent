@@ -161,6 +161,9 @@
 - **🚀 [NVIDIA AgentIQ](https://github.com/NVIDIA/AgentIQ)**  
   *简介：企业级智能体观测与优化工具包，提供运行时性能分析、执行流程追踪、超参数/提示词优化器，支持 MCP/A2A 协议。*
 
+- **🚀 [Agnost AI](https://agnost.ai/)**  
+  *简介：Agnost AI（YC 公司）出品，面向生产环境 AI Agent 的自维护评测平台。读取生产对话和 OpenTelemetry 链路，由 LLM 评审按自然语言规则检查每段完整对话，把失败对话转成评测数据集，并在每个 Pull Request 上以 CI 检查的方式运行评测，适用于聊天 Agent、语音 Agent 和 MCP 服务器。*
+
 ## 工具生态
 
 - **📖 [如何让你的 Agent 更准确：MCP 工具设计技巧](https://mp.weixin.qq.com/s/wpiROVdoJAHvolkEpYo20w)**  
