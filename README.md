@@ -184,6 +184,9 @@
 - **🛠️ [Aident Loadout](https://aident.ai) · [GitHub](https://github.com/Aident-AI/aident-skill)**  
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
+- **🏥 [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) · [MCP](https://healthvietnam.com/mcp)**  
+  *简介：开源（CC BY 4.0）循证医学参考目录、5 个可安装 `SKILL.md` 临床/营养技能包与零鉴权远程 Streamable HTTP MCP 服务器（`https://healthvietnam.com/mcp`）。内置 5 个只读临床工具，覆盖 8 种实时语言站点与 7 种语言入口（共 15 语种）及 16 个核心浏览器本地临床计算器（涵盖 WHO 亚太区 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、HbA1c 等，API 提供 37 个无状态计算器），免 API Key 即接即用。*
+
 
 ## 评测基准
 
