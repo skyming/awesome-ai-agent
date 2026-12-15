@@ -184,6 +184,9 @@
 - **🛠️ [Aident Loadout](https://aident.ai) · [GitHub](https://github.com/Aident-AI/aident-skill)**  
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
+- **🛠️ [AutoCat MCP](https://github.com/ij8055563-wq/Autocat-mec)**  
+  *简介：只读的 Solana 代币风险 MCP 服务器：用 RugCheck 给出风险分与未通过项，读取 mint/freeze 权限、LP 锁定、前十大户占比、价格与流动性，并附 50 条常见 Solana 报错的含义与修复方法；无需钱包、API key 或注册。MIT。*
+
 
 ## 评测基准
 
