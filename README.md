@@ -184,6 +184,9 @@
 - **🛠️ [Aident Loadout](https://aident.ai) · [GitHub](https://github.com/Aident-AI/aident-skill)**  
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
+- **🛠️ [TestMu Embody](https://www.testmuai.com/embody/) · [GitHub](https://github.com/LambdaTest/embody)**  
+  *简介：给 AI Agent 租用真实机器的托管服务：通过一个远程 MCP 服务器（`https://embody-mcp.lambdatest.com/mcp`，OAuth 登录）和 Agent Skill，让 Claude Code、Codex、Cursor 等 Agent 按分钟租用真实 iPhone、真实 Android 手机、Android 模拟器、iOS 模拟器、macOS 虚拟机或 Linux 桌面，看屏幕、点击、输入、运行命令、安装构建包并读取设备日志；租约结束后机器会被清空。按分钟计费，免费套餐含 500 积分。*
+
 
 ## 评测基准
 
