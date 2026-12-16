@@ -184,6 +184,9 @@
 - **🛠️ [Aident Loadout](https://aident.ai) · [GitHub](https://github.com/Aident-AI/aident-skill)**  
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
+- **📮 [USPS Mail MCP](https://mcpmails.com/physical) · [GitHub](https://github.com/FlicLabs/usps-mail-mcp)**  
+  *简介：免 API Key 的远程 Streamable HTTP MCP 服务器（`https://mcpmails.com/mcp/physical`，19 个工具）、零依赖 MIT 开源 stdio CLI 与 Agent Skill（Official MCP Registry: `com.mcpmails/usps-certified-handwritten-postcards`）：免费提供美国地址校验、邮资估算与 300 DPI 校样 PDF，并支持按件寄送真实照片明信片（$1.99）、平信（$2.49）、无窗真实 Forever 邮票手写信（$5.99）、USPS 挂号信 + 电子回执（$12.99）与 EDDM，走 Stripe Checkout 或 HTTP x402 Base USDC 结算。*
+
 
 ## 评测基准
 
