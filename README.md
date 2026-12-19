@@ -161,6 +161,9 @@
 - **🚀 [NVIDIA AgentIQ](https://github.com/NVIDIA/AgentIQ)**  
   *简介：企业级智能体观测与优化工具包，提供运行时性能分析、执行流程追踪、超参数/提示词优化器，支持 MCP/A2A 协议。*
 
+- **🧪 [agentest](https://github.com/srpadmanabhuni/agentest) · [PyPI](https://pypi.org/project/agentest-ai/)**  
+  *简介：开源（Apache-2.0）的 pytest 插件与命令行工具，基于工具调用型 AI Agent 的已记录 trace（OpenTelemetry，以及 LangGraph、CrewAI、OpenAI Agents SDK 等框架的记录），离线、确定性地检查 Agent 实际做了什么，不使用 LLM 作为评判。基于规则的检查可发现无依据的成功声明、未授权的工具调用、提示注入和个人数据泄露，失败项附带 trace 证据；提供 MCP 服务器供编码 Agent 检查 trace，以及用于 CI 的 GitHub Action。安装：`pip install agentest-ai`。*
+
 ## 工具生态
 
 - **📖 [如何让你的 Agent 更准确：MCP 工具设计技巧](https://mp.weixin.qq.com/s/wpiROVdoJAHvolkEpYo20w)**  
