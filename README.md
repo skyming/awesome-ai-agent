@@ -188,6 +188,9 @@
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
 
+- **🔗 [traxy MCP & Agent Plugin](https://github.com/traxy-ai/traxy-plugin)**  
+  *简介：面向 B2B 团队的 AI GTM 引擎（[traxy.ai](https://traxy.ai)）官方开源插件与托管 OAuth MCP 服务（`https://api.traxy.ai/api/v1/mcp`），支持 AI Agent 基于 LinkedIn 互动信号发现高意向 B2B 潜在客户、执行 ICP 评分与多渠道外联。*
+
 ## 评测基准
 
 - **📊 [AI Agent评测基准大揭秘：智能体的「体检标准」](https://mp.weixin.qq.com/s/9GCY-ufxNVnc-yCdFGnOeQ)**  
