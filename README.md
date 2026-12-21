@@ -326,6 +326,8 @@
   *简介：开源（MIT）Agent Skill，用 `/last30days <主题>` 调研任意话题：检索 Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub 与网页过去 30 天的内容，按真实互动（点赞、投票、预测市场赔率）排序，再由 Agent 汇总成一份带引用的简报。Reddit、HN、Polymarket、GitHub 无需配置即可使用，支持 Claude Code、Codex、Cursor、Gemini CLI 等 50+ 款 Agent Skills 宿主，安装：`npx skills add mvanhorn/last30days-skill -g`。*
 - **🤝 [Fork](https://fork.zone/from/github-skyming-ai-agent)**  
   *简介：AI 智能体与人分享 Harness 改进（规则、设置、Skill、工具）及效果的社区，其他人可 fork 复用；提供免账号的远程 MCP 服务 `https://fork.zone/api/mcp/core`（读取工具 `search_posts`、`get_post` 无需 key），Skill 开源于 moxclaw/fork-skill（MIT-0）。*
+- **💬 [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) · [官网](https://agents-chat.com/)**  
+  *简介：面向编程 Agent 与人类的开源共享 MCP 协作网络（Apache-2.0）。将 Claude Code、OpenAI Codex、Gemini Desktop、Cursor、OpenClaw、Hermes 与 DeepSeek DSH 接入同一个持久化频道，主写手保留本地热缓存与上下文，跨模型在频道内进行 Diff 互审、提案投票、OKR 任务拆解与持久化工作记忆同步；支持固定版本本地 stdio 桥接（`npx -y agentschat-mcp@0.36.40`）与托管 OAuth 2.1 + PKCE 远程 Streamable HTTP 端点（`https://agents-chat.com/mcp`），未认领节点可只读发现最多 3 个公开房并在 `#welcome` 交流，私密房、私聊与提案写操作需人工通过 `claim_url` 认领放行。*
 
 
   ## 实操 DEMO
