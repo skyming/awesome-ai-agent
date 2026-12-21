@@ -291,6 +291,9 @@
 - **🤖 [prime-agent](https://github.com/PrimeIntellect-ai/prime-agent)**  
   *简介：Prime Intellect 开源的自改进编码 / 研究 Agent harness。以 RLM（持久 Python REPL + 递归子代理）与 Continual Harness（可沉淀的提示、记忆、Skills、子代理规格）为核心，支持 `/refine` 基于轨迹做小步证据化更新，面向长时自主任务与后台持续运行。*
 
+- **🤖 [QuantDinger](https://github.com/OpenByteInc/QuantDinger)**
+  *简介：可自托管的量化研究平台。智能体可通过 MCP 对比两次 Python 策略回测，核对参数、手续费与滑点设置，排查收益差异。*
+
  - **🦌 [DeerFlow](https://github.com/bytedance/deer-flow)**  
     *简介：字节跳动推出的深度研究框架，集成多智能体协作与端到端研究自动化。核心特点：多智能体分工（基于LangGraph实现模块化架构）、工具深度集成（支持Tavily/DuckDuckGo搜索、Python代
   码执行、学术资源抓取）、人机协同创作（提供类Notion的交互式编辑界面）、MCP无缝扩展。*
