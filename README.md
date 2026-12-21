@@ -164,6 +164,9 @@
 - **🧪 [agentest](https://github.com/srpadmanabhuni/agentest) · [PyPI](https://pypi.org/project/agentest-ai/)**  
   *简介：开源（Apache-2.0）的 pytest 插件与命令行工具，基于工具调用型 AI Agent 的已记录 trace（OpenTelemetry，以及 LangGraph、CrewAI、OpenAI Agents SDK 等框架的记录），离线、确定性地检查 Agent 实际做了什么，不使用 LLM 作为评判。基于规则的检查可发现无依据的成功声明、未授权的工具调用、提示注入和个人数据泄露，失败项附带 trace 证据；提供 MCP 服务器供编码 Agent 检查 trace，以及用于 CI 的 GitHub Action。安装：`pip install agentest-ai`。*
 
+- **📊 [traceroot](https://github.com/traceroot-ai/traceroot)**  
+  *简介：开源的 AI Agent 持续改进平台。追踪每一次模型调用和工具调用，用 LLM 评判的检测器标记生产环境中失败的运行，并基于数据集运行评测；提供 Python / TypeScript SDK，支持 LangChain/LangGraph、OpenAI Agents SDK、CrewAI、Pydantic AI 等框架，可用 Docker 自托管，编码 Agent 也能通过 MCP 服务器或 CLI 读取 trace 与评测结果。*
+
 ## 工具生态
 
 - **📖 [如何让你的 Agent 更准确：MCP 工具设计技巧](https://mp.weixin.qq.com/s/wpiROVdoJAHvolkEpYo20w)**  
