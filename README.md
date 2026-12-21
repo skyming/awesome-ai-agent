@@ -109,6 +109,9 @@
 - **🧠 [Mnemoverse Memory](https://github.com/mnemoverse/mcp-memory-server)**  
   *简介：面向 AI Agent 的 MCP 持久记忆服务器。Agent 对召回的记忆反馈“有帮助”或“有误导”，后续召回会据此重新排序；同一份记忆在 Claude Code、Cursor、VS Code、ChatGPT 之间共用。两种接入方式：npm 包 `@mnemoverse/mcp-memory-server` 以 API key 在本地运行，或直连托管端点 `mcp.mnemoverse.com/mcp` 以 OAuth 登录。MCP 服务器与 Python SDK 为 MIT 开源，记忆引擎为托管服务，提供免费额度。*
 
+- **🧠 [Memory Cloud](https://github.com/DomiAi2026/memory-cloud)**  
+  *简介：跨 Agent 的云端记忆层。在 Claude Code、Codex、Cursor 等 Agent 里存下的项目规范、决策和经验，换一个 Agent、换一台电脑、开新会话或新项目都能召回；通过 stdio MCP 和 memcloud 命令行接入。*
+
 ## RAG 实践
 
 - **📖 [大淘宝技术-RAG 全链路技术详解](https://mp.weixin.qq.com/s/aA2PFaabKNlDq96jhAdDkQ)**  
