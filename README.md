@@ -279,6 +279,9 @@
 - **🤖 [DeepSeek-Harness]( https://github.com/deepseek-ai/deepseek-harness)**  
   *简介：DeepSeek出品，DeepSeek Harness（dsh）是由 DeepSeek AI 开发的开源 agent harness（智能体框架）,它采用一切皆插件的架构，并由 Cordis 驱动。*
 
+- **🤖 [computer-use-mini](https://github.com/joenayer/computer-use-mini)**  
+  *简介：单文件 Rust 实现的本地计算机使用 MCP Server 与 Skill：通过 Chrome MV3 扩展、OS 无障碍接口和持久化 PTY 在后台操控已登录浏览器与桌面应用，支持增量快照、人工接管与双击 Esc 急停。*
+
 - **🤖 [Pi](https://github.com/earendil-works/pi)**  
   *简介：由 Earendil 开发的开源最小化、可扩展的智能体框架（agent harness）与 AI 编码助手。它采用高度可定制的扩展架构，支持通过扩展、技能、提示词模板和主题进行深度定制，并可通过 npm 或 git 分享 Pi 包。*
 
