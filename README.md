@@ -109,6 +109,9 @@
 - **🧠 [Mnemoverse Memory](https://github.com/mnemoverse/mcp-memory-server)**  
   *简介：面向 AI Agent 的 MCP 持久记忆服务器。Agent 对召回的记忆反馈“有帮助”或“有误导”，后续召回会据此重新排序；同一份记忆在 Claude Code、Cursor、VS Code、ChatGPT 之间共用。两种接入方式：npm 包 `@mnemoverse/mcp-memory-server` 以 API key 在本地运行，或直连托管端点 `mcp.mnemoverse.com/mcp` 以 OAuth 登录。MCP 服务器与 Python SDK 为 MIT 开源，记忆引擎为托管服务，提供免费额度。*
 
+- **🧠 [Mirabase](https://github.com/mirabase/mirabase)**  
+  *简介：面向 AI Agent 的开源上下文系统，将版本化文件、可检索的知识库与长期记忆保存在同一个 Space 中。从文件和对话中提取的记忆会标明来源版本和原句，文件修改后记忆随之更新，被替代的事实保留在历史中；Context Compiler 为每个任务编译一份带引用、符合 token 预算的上下文包。支持多个 Agent 通过 MCP、REST API 或 SDK 按各自的权限共用，采用 Apache-2.0 许可证，可自托管。*
+
 ## RAG 实践
 
 - **📖 [大淘宝技术-RAG 全链路技术详解](https://mp.weixin.qq.com/s/aA2PFaabKNlDq96jhAdDkQ)**  
