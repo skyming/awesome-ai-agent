@@ -316,6 +316,9 @@
 - **🖥️ [Orkas](https://github.com/Orkas-AI/Orkas)**  
   *简介：开源、本地优先的多智能体桌面客户端，由 Commander 协调专业智能体并行或串行完成复杂任务，支持 macOS、Windows 与 Linux。*
 
+- **🖥️ [Superagent](https://github.com/pungme/superagent-desktop)**  
+  *简介：开源（MIT）桌面应用（macOS；Windows 版测试中），并行运行 Claude Code、Codex 与 Antigravity 编码智能体：由一个 Conductor 对话拆分任务，每个智能体使用独立的 git worktree 和分支，并在内置浏览器中自行检查结果。iOS 模拟器面板仅限 macOS；iPhone/iPad 伴侣应用通过端到端加密中继连接桌面端。*
+
  - **🤖 [SandBase Harness](https://github.com/sandbaseai/sandbase-harness)**
     *简介：本地优先的 TypeScript Agent Runtime，提供持久化会话、沙箱工具执行、MCP 集成、记忆、凭据、审计日志与执行回放，支持 Local、Docker、Kubernetes 和自托管部署。*
 
