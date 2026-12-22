@@ -218,6 +218,9 @@
   *简介：面向长程 LLM Agent 端云协同的系统性分析与评测基准，包含 128 个可执行数字工作区任务（其中 100 个含隐私标注），联合评估任务表现、云端成本与隐私暴露，对比查询路由、单步路由、端侧主导委派与端侧主导咨询四种协作策略。9B 端侧模型通过端云协同可以约 15% 的云端成本达到纯云端约 73% 的性能。[[code](https://github.com/OpenBMB/EC2-Bench)] [[project](https://passionate11.github.io/ec2-bench-project-page/)] [[dataset](https://huggingface.co/datasets/chengpingan/EC2-Bench)]*
 
 
+- **📊 [BlenderArena](https://arxiv.org/abs/2612.19785)**  
+  *简介：面向 3D 制作的智能体评测。智能体在 Blender 中接手已有工程，完成指定操作后交回文件。评测覆盖 202 个任务，检查模型、材质和动画等实际交付结果。[[code](https://github.com/SeeleAI/BlenderArena)] [[project](https://www.seeles.ai/research/blender-arena)]*
+
 ## 自我进化
 
 - **📄 [翁荔博客-通过Harness工程实现AI自我提升](https://mp.weixin.qq.com/s/kZrryL8_fxfq2pSFw6LSqg)**  
