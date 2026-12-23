@@ -265,8 +265,8 @@
 - **🛡️ [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer)**  
   *简介：Trustabl 开源（Apache-2.0，Go）的 AI Agent 与 MCP 服务器代码静态扫描器，用确定性规则检测可靠性与安全配置问题，如工具描述含糊、缺少重试与超时、参数未声明类型、缺少护栏、工具授权超出 Agent 声明用途等，并以针对性编辑应用修复建议。扫描完全在本地运行，无需账号、不上传代码、不调用 LLM（应用修复时使用用户自己的 Anthropic、OpenAI 或 Google 密钥）；覆盖 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP 等 9 个 SDK，输出文本、JSON 或 SARIF，也可作为本地 stdio MCP 服务器运行（`trustabl mcp`）。*
 
-- **🛡️ [Beacon Firewall](https://github.com/Beaconfirewall/beacon)**  
-  *简介：面向 AI Agent 与 MCP 工具的离线 AI 防火墙，纯 Rust 编写，每次检查约 0.26 毫秒，100% 本地运行。在公开基准 AgentDojo 上拦截 74/80 次攻击（92.5%）。免费使用。*
+- **🛡️ [Beacon Firewall](https://beaconfirewall.com)**  
+  *简介：面向 AI Agent 的离线提示注入防火墙，在 Agent 执行前检查工具输出、邮件、文档和 MCP 工具描述中的隐藏指令，每次检查约 0.26 毫秒。个人开发者免费，引擎闭源。*
 
 ## 开源项目
 
