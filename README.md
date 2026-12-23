@@ -217,6 +217,9 @@
 - **📊 [EC²-Bench (EC2-Bench)](https://arxiv.org/abs/2610.17816)**  
   *简介：面向长程 LLM Agent 端云协同的系统性分析与评测基准，包含 128 个可执行数字工作区任务（其中 100 个含隐私标注），联合评估任务表现、云端成本与隐私暴露，对比查询路由、单步路由、端侧主导委派与端侧主导咨询四种协作策略。9B 端侧模型通过端云协同可以约 15% 的云端成本达到纯云端约 73% 的性能。[[code](https://github.com/OpenBMB/EC2-Bench)] [[project](https://passionate11.github.io/ec2-bench-project-page/)] [[dataset](https://huggingface.co/datasets/chengpingan/EC2-Bench)]*
 
+- **📊 [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)**  
+  *简介：MIT / CC0-1.0 开源语音智能体评测基准图谱（v1.1.0），逐条核验收录 16 项涵盖 ASR、端到端语音对话（Speech-to-Speech）、全双工打断轮转与桌面操控的开源基准，提供零依赖 Node CLI 与 JSONL/CSV 导出。[[explorer](https://sophon-llc.github.io/voice-agent-benchmark-landscape/)] [[Zenodo DOI](https://zenodo.org/records/25570051)] [[Kaggle](https://www.kaggle.com/datasets/stephenstovall/voice-agent-benchmark-landscape)]*
+
 
 ## 自我进化
 
