@@ -371,3 +371,6 @@
 
 - **📚 [AI 工程师实战指南（The AI Engineer's Field Guide）](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)**  
   *简介：免费开源三语（简中/繁中/英文）AI 工程与 Agent 实战电子书，全 10 章涵盖大模型底层、BM25+向量混合 RAG、有限状态机（FSM）Agent、MCP 最小服务与本地部署，全书代码通过 Python 3.12 单元测试并附可执行 Colab。*
+
+- **📚 [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)**  
+  *简介：开源（MIT）的免费 LLM API 数据集，整理 97 家提供免费额度或试用额度的模型 API，注明限额、是否需要信用卡、是否兼容 OpenAI 以及核验日期，并附带 MCP 服务器，可在 Agent 中直接查询。*
