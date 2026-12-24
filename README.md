@@ -190,6 +190,9 @@
 
 ## 评测基准
 
+- **📊 [Claude Code 四套 Computer Use 延迟实测：网页 1.48 秒 vs 桌面 5.67 秒](https://blog.lynxflow.co/posts/claude-code-computer-use-four-schemes/)**  
+  *简介：实测对比浏览器与桌面四套 Computer Use 自动化控制路径的端到端延迟、稳定性与工程选型（[English](https://blog.lynxflow.co/en/posts/claude-code-computer-use-four-schemes/)）。*
+
 - **📊 [AI Agent评测基准大揭秘：智能体的「体检标准」](https://mp.weixin.qq.com/s/9GCY-ufxNVnc-yCdFGnOeQ)**  
   *简介：深度解析主流Agent评估体系，系统性梳理 GAIA、AgentBench、PaperBench、WAA等七大主流评测基准，覆盖通用能力、安全鲁棒性、中文场景及科研复现等多维度评估体系。*
 
