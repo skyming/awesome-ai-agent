@@ -187,6 +187,9 @@
 - **🛠️ [Aident Loadout](https://aident.ai) · [GitHub](https://github.com/Aident-AI/aident-skill)**  
   *简介：面向 AI Agent 的能力层：通过一个远程 MCP 服务器（`https://loadout.aident.ai/mcp`）、CLI 或 Skill，让 Claude Code、Codex、Cursor、ChatGPT 等 Agent 一次配置即可调用 400+ 专家编写的 Skills；凭据保存在 Aident Vault 中不暴露给模型，每次调用都记录在 Audit 里。*
 
+- **📡 [FinHot MCP](https://github.com/wangdada8208/finhot-mcp) · [Agent 接入页](https://finhot.wangdada8208.xyz/agent)**  
+  *简介：免费、匿名只读、无需 API Key 的中英双语金融与科技情报平台。提供远程 Streamable HTTP MCP Server（`https://finhot.wangdada8208.xyz/api/mcp`，v4.0.0，含 7 个只读工具：`finhot_get_latest`、`finhot_search`、`finhot_get_hot_topics`、`finhot_get_story`、`finhot_get_daily`、`finhot_get_weekly`、`finhot_get_monthly`）、REST API v1（OpenAPI 3.1）、`llms.txt` 与双语 RSS，支持 `lang: "en"` / `lang=en`。文档与参考配置仓库为 MIT 开源，托管后端闭源；AI 辅助聚类与摘要均保留原文链接，重要决策请核对原始来源。*
+
 
 ## 评测基准
 
