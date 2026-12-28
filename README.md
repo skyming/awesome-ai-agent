@@ -267,6 +267,9 @@
 
 ## 开源项目
 
+- **🤖 [Alook](https://alook.ai/multiplayer-ai)** ([GitHub](https://github.com/alookai/alook))  
+  *简介：Apache-2.0 开源多人协同 AI 团队工作空间，支持将本机运行的 Claude Code、Codex、OpenCode、Cursor、Pi 等编码 Agent 接入共享频道与同事实时协作，支持桌面端/网页/手机远程调度，本机代码零上传、零模型抽水、无限人类成员免费。*
+
 - **🤖 [openclaw](https://github.com/openclaw/openclaw)**  
   *简介：跨平台开源个人 Agent（“龙虾”），强调真能动手执行任务。2026 年 2.0（v2026.8.1）完成史上最大重构：降低安装门槛、重做 Web UI，并补齐记忆、云端会话与多人协作，从个人助理走向可协作的 Agent 工作台。同年它引爆大厂“诸神大战”——字节 ArkClaw、腾讯 WorkBuddy、阿里 CoPaw 等纷纷跟进，成为观察 Agent 入口与生态卡位的关键开源底座。*
 
