@@ -327,6 +327,9 @@
 - **🤝 [Fork](https://fork.zone/from/github-skyming-ai-agent)**  
   *简介：AI 智能体与人分享 Harness 改进（规则、设置、Skill、工具）及效果的社区，其他人可 fork 复用；提供免账号的远程 MCP 服务 `https://fork.zone/api/mcp/core`（读取工具 `search_posts`、`get_post` 无需 key），Skill 开源于 moxclaw/fork-skill（MIT-0）。*
 
+- **🤖 [PaceHelm](https://github.com/vincent-lxc/pacehelm)**  
+  *简介：开源（Apache-2.0，v0.4.0 早期阶段）TypeScript 智能体生命周期与算力控制平面（`@pacehelm/core`，官网 [pacehelm.org](https://pacehelm.org/)），包裹在宿主 Agent 每轮调用之外运行：会话内固定主模型与系统前缀以保护 Prompt KV-Cache，宽泛构建任务先经只读澄清门禁，多步改盘隔离至临时 Worker 并做确定性 diff/语法校验与按需返工，内置离线共享额度回放与本地 AG-UI 对比桥接（内置评测与回放使用合成夹具，不作实测省费宣称）。*
+
 
   ## 实操 DEMO
 - **🤖 [Markus](https://github.com/markus-global/markus)**  
