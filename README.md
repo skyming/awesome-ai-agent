@@ -217,6 +217,9 @@
 - **📊 [EC²-Bench (EC2-Bench)](https://arxiv.org/abs/2610.17816)**  
   *简介：面向长程 LLM Agent 端云协同的系统性分析与评测基准，包含 128 个可执行数字工作区任务（其中 100 个含隐私标注），联合评估任务表现、云端成本与隐私暴露，对比查询路由、单步路由、端侧主导委派与端侧主导咨询四种协作策略。9B 端侧模型通过端云协同可以约 15% 的云端成本达到纯云端约 73% 的性能。[[code](https://github.com/OpenBMB/EC2-Bench)] [[project](https://passionate11.github.io/ec2-bench-project-page/)] [[dataset](https://huggingface.co/datasets/chengpingan/EC2-Bench)]*
 
+- **📊 [StayLocal](https://github.com/Mine-FNL/staylocal)**  
+  *简介：开源的开放式抽取（open-book extraction）评测基准：140 篇文档，7 个子集（meetings、finance、legal、people、sales、ops、knowledge）各 20 篇，4 个难度级别（L1–L4）各 35 篇，共 28 种现象。一行只有当所有 gold 字段匹配、所有证据片段出现在文档中、且所有 abstain 字段为空时才算正确；随附零依赖评分脚本 evaluate.py 与 inspect-ai 的 eval.yaml。仓库内目前只有 gold 自回放的满分基线（1.0），尚无任何系统的公开成绩。*
+
 
 ## 自我进化
 
