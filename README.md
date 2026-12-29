@@ -340,6 +340,9 @@
 - **🤖 [Sno Station](https://github.com/sno-ai/sno-station)**  
   *简介：开源、本地运行的多智能体团队，把 Codex、Claude Code、Cursor、Hermes Agent 和 OpenClaw 放进同一个团队：一个 Agent 额度用完，另一个接着做同一个任务；写代码的和审代码的不是同一个 Agent，跨厂商互相评审。Apache-2.0。*
 
+- **🤖 [Project ALICE](https://github.com/Perry2004/project-alice)**  
+  *简介：Drop an AI agent into a world you composed——开源（MIT）AI Agent 仿真沙箱，将 Agent 放入真实 Linux microVM 中运行，同时在宿主机侧通过 DNS/HTTP/TLS 网关构建完全由 YAML 定义的虚拟互联网与外部世界，用于安全评估与行为观测。*
+
 ## 资源中心
 
 - **📚 [awesome-foundation-agents](https://github.com/FoundationAgents/awesome-foundation-agents)**  
