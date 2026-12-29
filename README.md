@@ -371,3 +371,6 @@
 
 - **📚 [AI 工程师实战指南（The AI Engineer's Field Guide）](https://ai-purplemaple.com/learn/zh-cn/books/ai-engineering/)**  
   *简介：免费开源三语（简中/繁中/英文）AI 工程与 Agent 实战电子书，全 10 章涵盖大模型底层、BM25+向量混合 RAG、有限状态机（FSM）Agent、MCP 最小服务与本地部署，全书代码通过 Python 3.12 单元测试并附可执行 Colab。*
+
+- **📚 [awesome-ai-agents-templates](https://github.com/VectoreeAI/awesome-ai-agents-templates)**  
+  *简介：按用途分类的开源 AI Agent 模板精选列表，涵盖编程 Agent、桌面协作、RAG、浏览器 Agent 和视频等，每条链接到上游仓库，提供中英文说明。*
