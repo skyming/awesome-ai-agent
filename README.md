@@ -332,6 +332,9 @@
 - **🤖 [Markus](https://github.com/markus-global/markus)**  
   *简介：开源 AI 工作团队（AI Workforce）平台，用角色化智能体组建团队、拆解并委派任务、并行执行与质量评审，内置跨会话持久记忆与智能体间通信，支持自托管。*
 
+- **🤖 [CoreMan](https://github.com/wxkingstar/CoreMan)**  
+  *简介：开源（MIT）、自托管的团队 AI 员工平台，把 Claude Code、Codex、OpenCode、Antigravity 接入飞书和企业微信群聊，在自己的机器上运行。调用内部系统时按提问人的权限执行，写操作由提问人点确认卡放行。飞书支持完整能力，企业微信目前支持基础聊天、扫码建机器人与个人授权；需自备 CLI 订阅或 API 账号。*
+
 - **🤖 [Orbi](https://github.com/orbi-build/orbi)**  
   *简介：开源（AGPL-3.0）、可自托管的 GitHub 交付 Agent（[官网](https://orbi.build/zh/?ref=dir-skyming)）。给 Issue 打上 `ai-ready` 标签后，Agent 在隔离 worktree 中实现并测试、开 PR，再由另一个 AI 会话独立评审、修复问题，评审与 CI 都通过后才合并；GitHub Issues 即唯一状态存储，无数据库与队列。*
 - **🤖 [Volt](https://github.com/LeulAria/VOLT)**  
