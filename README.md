@@ -109,6 +109,9 @@
 - **🧠 [Mnemoverse Memory](https://github.com/mnemoverse/mcp-memory-server)**  
   *简介：面向 AI Agent 的 MCP 持久记忆服务器。Agent 对召回的记忆反馈“有帮助”或“有误导”，后续召回会据此重新排序；同一份记忆在 Claude Code、Cursor、VS Code、ChatGPT 之间共用。两种接入方式：npm 包 `@mnemoverse/mcp-memory-server` 以 API key 在本地运行，或直连托管端点 `mcp.mnemoverse.com/mcp` 以 OAuth 登录。MCP 服务器与 Python SDK 为 MIT 开源，记忆引擎为托管服务，提供免费额度。*
 
+- **🧠 [ReMynd](https://remyndai.com)**\
+  *简介：面向 macOS 用户和 AI Agent 的桌面记忆工具，可捕获当前活动窗口，并在 Mac 上转录语音。数据默认保存在本机，免费版支持 Claude Code、Codex 及其他兼容 MCP 的 Agent。*
+
 ## RAG 实践
 
 - **📖 [大淘宝技术-RAG 全链路技术详解](https://mp.weixin.qq.com/s/aA2PFaabKNlDq96jhAdDkQ)**  
